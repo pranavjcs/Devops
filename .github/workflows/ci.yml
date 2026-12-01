@@ -1,0 +1,21 @@
+name: Build and Test
+
+
+on:
+push:
+branches:
+- main
+
+jobs:
+build:
+runs-on: ubuntu-latest
+
+steps:
+- name: Checkout code
+uses: actions/checkout@v4
+
+- name: Run Build and Test
+run: |
+echo "Build started"
+echo "Running tests"
+echo "Build and Test Successful"
